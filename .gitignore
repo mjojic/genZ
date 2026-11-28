@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.env
+netflix_demo/runs/
+netflix_demo/downloads/
+netflix_demo/prepared/

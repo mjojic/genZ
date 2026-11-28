@@ -1,0 +1,8 @@
+{
+  "target_source": "experiment_movies_linear_32dim_dec19.mat",
+  "target_source_sha256": "0c75221c50ed285d1c95c10201c18d2cc7a06b13dfb6823a46aea1e5942497cd",
+  "definition": "First 32 components of Vt.T from uncentered ratings SVD; no singular-value scaling. Most-rated 512 movies; original 410/102 split.",
+  "saved_run": "Netflix stability run_01 (2026-07-27)",
+  "saved_assignments_sha256": "af88b2c5b577c80110ab5381cc15f919530c37abcf465a761d820ca6f4e4101b",
+  "note": "SVD representation uses full ratings before the GenZ movie split. Semantic learning and refitting use training movies only; this is an embedding-prediction demonstration, not fully inductive recommendation."
+}
