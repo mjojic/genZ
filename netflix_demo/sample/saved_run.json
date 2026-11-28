@@ -1,0 +1,305 @@
+{
+  "description": "Historical real Netflix run 01: 10 proposals, two +5/-2 cycles; non-targeted extreme exemplars. For inspection, not a checkpoint for the new demo.",
+  "features": [
+    "Released in the early 2000s (2001–2004)",
+    "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+    "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+    "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+    "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)",
+    "Predominantly sincere, sentimental/inspirational movies; not ironic/raunchy spoofs or quirky indie comedies"
+  ],
+  "events": [
+    {
+      "type": "baseline",
+      "proposal": 0,
+      "active_features": [],
+      "metrics": {
+        "train_cs": 0.23316431850367145,
+        "test_cs": 0.21848709911831107
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 1,
+      "attempt": 1,
+      "characteristic": "Released in the early 2000s (2001–2004)",
+      "n_matching": 221,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)"
+      ],
+      "before": {
+        "train_cs": 0.23316431850367145,
+        "test_cs": 0.21848709911831107
+      },
+      "metrics": {
+        "train_cs": 0.309683033073212,
+        "test_cs": 0.2845733066207252
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 2,
+      "attempt": 2,
+      "characteristic": "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+      "n_matching": 302,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)"
+      ],
+      "before": {
+        "train_cs": 0.309683033073212,
+        "test_cs": 0.2845733066207252
+      },
+      "metrics": {
+        "train_cs": 0.35561451773010294,
+        "test_cs": 0.32705988084505766
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 3,
+      "attempt": 3,
+      "characteristic": "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+      "n_matching": 360,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories"
+      ],
+      "before": {
+        "train_cs": 0.35561451773010294,
+        "test_cs": 0.32705988084505766
+      },
+      "metrics": {
+        "train_cs": 0.3871569734791548,
+        "test_cs": 0.35272701101929804
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 4,
+      "attempt": 4,
+      "characteristic": "Predominantly PG/PG-13 rated, avoiding hard-R intensity (graphic violence/gore or raunchy/crude content)",
+      "n_matching": 293,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Predominantly PG/PG-13 rated, avoiding hard-R intensity (graphic violence/gore or raunchy/crude content)"
+      ],
+      "before": {
+        "train_cs": 0.3871569734791548,
+        "test_cs": 0.35272701101929804
+      },
+      "metrics": {
+        "train_cs": 0.4106901801141566,
+        "test_cs": 0.37484744161926853
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 5,
+      "attempt": 5,
+      "characteristic": "Awards-season prestige: titles with major awards recognition (e.g., Best Picture nominations/wins or multiple Oscars)",
+      "n_matching": 126,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Predominantly PG/PG-13 rated, avoiding hard-R intensity (graphic violence/gore or raunchy/crude content)",
+        "Awards-season prestige: titles with major awards recognition (e.g., Best Picture nominations/wins or multiple Oscars)"
+      ],
+      "before": {
+        "train_cs": 0.4106901801141566,
+        "test_cs": 0.37484744161926853
+      },
+      "metrics": {
+        "train_cs": 0.4327649359091284,
+        "test_cs": 0.39819651209130935
+      }
+    },
+    {
+      "type": "prune",
+      "removed": "Awards-season prestige: titles with major awards recognition (e.g., Best Picture nominations/wins or multiple Oscars)",
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Predominantly PG/PG-13 rated, avoiding hard-R intensity (graphic violence/gore or raunchy/crude content)"
+      ],
+      "metrics": {
+        "train_cs": 0.4106901801141566,
+        "test_cs": 0.37484744161926853
+      },
+      "proposal": 5
+    },
+    {
+      "type": "prune",
+      "removed": "Predominantly PG/PG-13 rated, avoiding hard-R intensity (graphic violence/gore or raunchy/crude content)",
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories"
+      ],
+      "metrics": {
+        "train_cs": 0.3871569734791548,
+        "test_cs": 0.35272701101929804
+      },
+      "proposal": 5
+    },
+    {
+      "type": "add",
+      "proposal": 6,
+      "attempt": 6,
+      "characteristic": "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+      "n_matching": 179,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)"
+      ],
+      "before": {
+        "train_cs": 0.3871569734791548,
+        "test_cs": 0.35272701101929804
+      },
+      "metrics": {
+        "train_cs": 0.42097728030346737,
+        "test_cs": 0.38132458097412514
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 7,
+      "attempt": 7,
+      "characteristic": "Skews toward sequels or entries in established franchises/brands (e.g., Star Wars, Bond, American Pie, Austin Powers, Planet of the Apes)",
+      "n_matching": 144,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+        "Skews toward sequels or entries in established franchises/brands (e.g., Star Wars, Bond, American Pie, Austin Powers, Planet of the Apes)"
+      ],
+      "before": {
+        "train_cs": 0.42097728030346737,
+        "test_cs": 0.38132458097412514
+      },
+      "metrics": {
+        "train_cs": 0.43110591524115055,
+        "test_cs": 0.3922488736574201
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 8,
+      "attempt": 8,
+      "characteristic": "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)",
+      "n_matching": 106,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+        "Skews toward sequels or entries in established franchises/brands (e.g., Star Wars, Bond, American Pie, Austin Powers, Planet of the Apes)",
+        "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)"
+      ],
+      "before": {
+        "train_cs": 0.43110591524115055,
+        "test_cs": 0.3922488736574201
+      },
+      "metrics": {
+        "train_cs": 0.4580638274989788,
+        "test_cs": 0.41895761058661224
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 9,
+      "attempt": 9,
+      "characteristic": "Skews toward older catalog titles, with multiple 1980s releases",
+      "n_matching": 110,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+        "Skews toward sequels or entries in established franchises/brands (e.g., Star Wars, Bond, American Pie, Austin Powers, Planet of the Apes)",
+        "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)",
+        "Skews toward older catalog titles, with multiple 1980s releases"
+      ],
+      "before": {
+        "train_cs": 0.4580638274989788,
+        "test_cs": 0.41895761058661224
+      },
+      "metrics": {
+        "train_cs": 0.47345198891905843,
+        "test_cs": 0.43056880121418856
+      }
+    },
+    {
+      "type": "add",
+      "proposal": 10,
+      "attempt": 10,
+      "characteristic": "Predominantly sincere, sentimental/inspirational movies; not ironic/raunchy spoofs or quirky indie comedies",
+      "n_matching": 188,
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+        "Skews toward sequels or entries in established franchises/brands (e.g., Star Wars, Bond, American Pie, Austin Powers, Planet of the Apes)",
+        "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)",
+        "Skews toward older catalog titles, with multiple 1980s releases",
+        "Predominantly sincere, sentimental/inspirational movies; not ironic/raunchy spoofs or quirky indie comedies"
+      ],
+      "before": {
+        "train_cs": 0.47345198891905843,
+        "test_cs": 0.43056880121418856
+      },
+      "metrics": {
+        "train_cs": 0.49694567239828125,
+        "test_cs": 0.45252004043917793
+      }
+    },
+    {
+      "type": "prune",
+      "removed": "Skews toward sequels or entries in established franchises/brands (e.g., Star Wars, Bond, American Pie, Austin Powers, Planet of the Apes)",
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+        "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)",
+        "Skews toward older catalog titles, with multiple 1980s releases",
+        "Predominantly sincere, sentimental/inspirational movies; not ironic/raunchy spoofs or quirky indie comedies"
+      ],
+      "metrics": {
+        "train_cs": 0.48882782963651455,
+        "test_cs": 0.44598529226890676
+      },
+      "proposal": 10
+    },
+    {
+      "type": "prune",
+      "removed": "Skews toward older catalog titles, with multiple 1980s releases",
+      "active_features": [
+        "Released in the early 2000s (2001–2004)",
+        "Mainstream blockbuster crowd-pleasers (high-concept or spectacle-driven)",
+        "Not science fiction, superhero, or horror; predominantly grounded, real-world stories",
+        "Lower critical acclaim/awards: mostly average-to-poor reviews with little or no major awards recognition (non-prestige studio genre fare)",
+        "Skews toward romantic comedies and relationship-centered stories (female-oriented studio fare)",
+        "Predominantly sincere, sentimental/inspirational movies; not ironic/raunchy spoofs or quirky indie comedies"
+      ],
+      "metrics": {
+        "train_cs": 0.4742432056295028,
+        "test_cs": 0.43581390792522173
+      },
+      "proposal": 10
+    }
+  ],
+  "final_metrics": {
+    "train_cs": 0.4742432056295028,
+    "test_cs": 0.43581390792522173
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/njojic/genZ/releases/download/netflix-data-v1/netflix_data.npz",
+  "sha256": "4594bcb3fa8f5acbda478e6c7bb152a694b0c41e03e31872a75e0734fd04f314",
+  "bytes": 206772902,
+  "shape": [
+    480189,
+    17770
+  ],
+  "nonzero_ratings": 100480507,
+  "format": "SciPy CSR NPZ, float32; rows anonymous users, columns movie ID minus one; no user-ID map or dates included"
+}
